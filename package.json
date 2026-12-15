@@ -1,0 +1,7 @@
+{
+  "name": "civiclens-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CivicLens Bengaluru on Netlify (static site + serverless function + Netlify Blobs)",
+  "dependencies": { "@netlify/blobs": "^11.1.13" }
+}
